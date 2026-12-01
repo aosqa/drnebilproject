@@ -1,0 +1,26 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.sqlite3
+*.sqlite3-journal
+*.log
+local_settings.py
+db.sqlite3
+
+# Environment & virtualenvs
+.env
+.venv/
+venv/
+ENV/
+
+# Passenger / hosting temp & runtime
+passenger_wsgi.pyc
+tmp/
+public/
+
+# Editors & OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

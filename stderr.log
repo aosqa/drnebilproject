@@ -132,3 +132,639 @@ Traceback (most recent call last):
   File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
     raise DisallowedHost(msg)
 django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'drnebilortho.com'. You may need to add 'drnebilortho.com' to ALLOWED_HOSTS.
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /robots.txt
+Not Found: /ads.txt
+Not Found: /app-ads.txt
+Not Found: /sellers.json
+Not Found: /.well-known/assetlinks.json
+Not Found: /.well-known/security.txt
+Not Found: /.well-known/apple-app-site-association
+Not Found: /.well-known/openid-configuration
+Not Found: /manifest.json
+Not Found: /humans.txt
+Not Found: /sitemap.xml
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Not Found: /favicon.ico
+Not Found: /favicon.png
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Not Found: /favicon.png
+Not Found: /favicon.ico
+Not Found: /favicon.ico
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'mail.drnebilortho.com'. You may need to add 'mail.drnebilortho.com' to ALLOWED_HOSTS.
+Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/utils/deprecation.py", line 119, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/drnebiho/virtualenv/drnebilproject/3.11/lib/python3.11/site-packages/django/http/request.py", line 203, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'www.drnebilortho.com'. You may need to add 'www.drnebilortho.com' to ALLOWED_HOSTS.
+Not Found: /favicon.ico
+Not Found: /favicon.ico
