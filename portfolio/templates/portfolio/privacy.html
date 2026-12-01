@@ -1,0 +1,14 @@
+{% extends "portfolio/base.html" %}
+{% block title %}Booking privacy | Dr. Nebil Tamene{% endblock %}
+{% block content %}
+  <section class="wrap section">
+    <div class="message-card">
+      <p class="eyebrow"><span></span> Appointments</p>
+      <h1>Booking privacy</h1>
+      <p>The appointment form collects your name, phone number and preferred date and time window. The clinic uses those details to review your request, contact you and manage the appointment.</p>
+      <p>The booking system stores a reference number and the request status. It uses a session cookie to show your receipt after submission.</p>
+      <p>For questions about your request or to ask the clinic to update or remove your information, call <a href="tel:9000">9000</a>.</p>
+      <a class="button" href="{% url 'portfolio:book' %}">Back to booking <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+{% endblock %}

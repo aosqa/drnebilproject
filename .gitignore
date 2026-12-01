@@ -24,3 +24,8 @@ public/
 .vscode/
 *.swp
 .DS_Store
+
+# Collected static files
+staticfiles/
+*.sqlite3-wal
+*.sqlite3-shm

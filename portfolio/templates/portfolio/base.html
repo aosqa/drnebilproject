@@ -1,0 +1,36 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block description %}Orthopedic care with Dr. Nebil Tamene at Ethio Tebib Hospital in Addis Ababa. Explore services and request an appointment.{% endblock %}">
+  <meta name="theme-color" content="#183f34">
+  <title>{% block title %}Dr. Nebil Tamene | Orthopedic Surgeon in Addis Ababa{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'portfolio/site.css' %}">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="{% url 'portfolio:home' %}" class="brand">
+        <span class="brand-mark" aria-hidden="true">N<span>T</span></span>
+        <span class="brand-label"><strong>Dr. Nebil Tamene</strong><small>Orthopedic Surgeon</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="{% url 'portfolio:home' %}#about">About</a>
+        <a class="nav-link" href="{% url 'portfolio:home' %}#services">Services</a>
+        <a class="nav-link" href="{% url 'portfolio:home' %}#visit">Visit</a>
+        <a class="button button-small" href="{% url 'portfolio:book' %}"{% if request.resolver_match.url_name == 'book' %} aria-current="page"{% endif %}>Book a visit <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div><strong>Dr. Nebil Tamene</strong><p>Orthopedic Surgeon · Addis Ababa, Ethiopia</p></div>
+      <div class="footer-links"><a href="{% url 'portfolio:privacy' %}">Booking privacy</a><a href="tel:9000">Hospital · 9000</a></div>
+    </div>
+  </footer>
+</body>
+</html>

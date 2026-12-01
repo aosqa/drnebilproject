@@ -1,0 +1,14 @@
+{% extends "portfolio/base.html" %}
+{% block title %}Request received | Dr. Nebil Tamene{% endblock %}
+{% block content %}
+  <section class="wrap section">
+    <div class="message-card">
+      <p class="eyebrow"><span></span> Appointment request</p>
+      <h1>Request received.</h1>
+      <p>Clinic staff will call you to confirm availability and agree on your appointment time.</p>
+      <div class="receipt"><strong>Request reference</strong><p>{{ reference }}</p></div>
+      <p>To follow up or change your request, call <a href="tel:9000">9000</a>.</p>
+      <a class="button" href="{% url 'portfolio:home' %}">Back to home <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+{% endblock %}
